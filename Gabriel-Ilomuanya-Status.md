@@ -1,4 +1,7 @@
 ## 09.24.2021
+Kind of ran into a problem this week. It turns out that webflow does not allow embedded javascript code unless you have the paid version. Seeing as it is abut 15$ a month, I spent most of this week researching alternative approaches but it is looking like I am going to have to pay for it to avoid starting all over. This weekend is going to be more research but if by monday, I do not have any alternative, then I will pay for it and begin the actual code.
+
+## 09.24.2021
 
 I am still new to Webflow, so this week and last week, I took out time to familiarize myself more with all it's features. I am still deciding whether I want to embed code into the current project for the calculations or export the project code and then add the calculations there. These weeks considered of planning this specific detail. Next week, I will have decided on which route to take and begin implementing it. This will handle the lot information each time a new ticket is registered.
  
