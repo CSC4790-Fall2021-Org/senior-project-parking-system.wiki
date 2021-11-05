@@ -1,3 +1,6 @@
+## 11.05.2021
+Unfortunately, I was pretty sick last week and was not able to work on the system. However, this week, I noticed some bugs on the parking test demo when switching the ticket prices. This bug messes up the calculations when trying to remove a ticket after changing the price and adding new tickets. I found the problem and have fixed it. I chose to fix it on the demo first instead of after embedding it to the site, that way when I do so, it would be easier to implement. These will be the steps for next week, as well as making the ticket info appear in the correct format with the business rules. 
+
 ## 10.08.2021
 Decided to just pay for the premium webflow. However, it has been a while since I did embedded code in javascript. so I just created a demo program on visual studio code and ran some test programs to practice the syntax and getting it to do what I need it to do. Next week, I will begin implementing these processes into this program.
 
