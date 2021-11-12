@@ -1,4 +1,8 @@
 ## 11.05.2021
+This week, I exported my code out of webflow and merged it with the test code I had. This took a little longer because now I am working with multiple pages and tabs, as well as having to make it actually print a ticket. The next steps would be to fix the code so each price change leads to the same lot monitor page and actually changes the price on there. I also have to format the printed tickets correctly, as well as add password protection and credit card functionality. This is what I will focus on for the next sprint, starting with the price changes next week. 
+
+
+## 11.05.2021
 Unfortunately, I was pretty sick last week and was not able to work on the system. However, this week, I noticed some bugs on the parking test demo when switching the ticket prices. This bug messes up the calculations when trying to remove a ticket after changing the price and adding new tickets. I found the problem and have fixed it. I chose to fix it on the demo first instead of after embedding it to the site, that way when I do so, it would be easier to implement. These will be the steps for next week, as well as making the ticket info appear in the correct format with the business rules. 
 
 ## 10.08.2021
