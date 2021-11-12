@@ -1,4 +1,4 @@
-## 11.05.2021
+## 11.12.2021
 This week, I exported my code out of webflow and merged it with the test code I had. This took a little longer because now I am working with multiple pages and tabs, as well as having to make it actually print a ticket. The next steps would be to fix the code so each price change leads to the same lot monitor page and actually changes the price on there. I also have to format the printed tickets correctly, as well as add password protection and credit card functionality. This is what I will focus on for the next sprint, starting with the price changes next week. 
 
 
