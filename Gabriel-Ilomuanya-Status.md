@@ -1,3 +1,6 @@
+## 11.19.2021
+I ran into a minor problem this week. I was attempting to make the pricing selection so you can select a price on a different html page and it would be the price set on the lot monitor page. I could not get it to work after trying several solutions. However, I came across some suggestions this morning about possible using local storage to store and load the prices as variables. There were also some made using libraries. My goal for next week is to look into these suggestions, and select one that best fits my program. If I still cannot find a solution, then I will be forced to have the pricing selection on the same page like it is on my demo. 
+
 ## 11.12.2021
 This week, I exported my code out of webflow and merged it with the test code I had. This took a little longer because now I am working with multiple pages and tabs, as well as having to make it actually print a ticket. The next steps would be to fix the code so each price change leads to the same lot monitor page and actually changes the price on there. I also have to format the printed tickets correctly, as well as add password protection and credit card functionality. This is what I will focus on for the next sprint, starting with the price changes next week. 
 
