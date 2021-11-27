@@ -1,3 +1,6 @@
+## 11.26.2021
+Instead of having the rate selection on a different page, I added it to the lot monitor page, just to make everything easier to use. This way attendants do not have to keep moving pages to find it. I used html/js show and hide element features to switch between selecting pricing and controlling the lot monitor. I have it working to switch prices and added a button to hide/show pricing selection. Next week, I will finish up the lot monitor page completely and begin adding password protection/credit card functionality.
+
 ## 11.19.2021
 I ran into a minor problem this week. I was attempting to make the pricing selection so you can select a price on a different html page and it would be the price set on the lot monitor page. I could not get it to work after trying several solutions. However, I came across some suggestions this morning about possible using local storage to store and load the prices as variables. There were also some made using libraries. My goal for next week is to look into these suggestions, and select one that best fits my program. If I still cannot find a solution, then I will be forced to have the pricing selection on the same page like it is on my demo. 
 
