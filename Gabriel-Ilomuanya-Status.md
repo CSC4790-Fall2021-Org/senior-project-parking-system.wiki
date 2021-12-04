@@ -1,3 +1,6 @@
+## 12.04.2021
+This week, I finalized most of the important features of the ticket system. I fixed a problem where the revert ticket button would make the wrong calculations after switching to and from payment types. This has been resolved and works properly now. I also worked on the print summary button and now it actually prints out the summary of how many cars parked at each price. This week I finalized the work I intended to do on this project for this class.
+
 ## 11.26.2021
 Instead of having the rate selection on a different page, I added it to the lot monitor page, just to make everything easier to use. This way attendants do not have to keep moving pages to find it. I used html/js show and hide element features to switch between selecting pricing and controlling the lot monitor. I have it working to switch prices and added a button to hide/show pricing selection. Next week, I will finish up the lot monitor page completely and begin adding password protection/credit card functionality.
 
